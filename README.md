@@ -58,7 +58,7 @@ and nothing else.
 
 ## Licence
 
-No licence file yet. Add one before sharing the code.
+MIT, see `LICENSE`.
 
 ---
 
