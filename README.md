@@ -14,6 +14,10 @@ news radio. One click starts it, one click stops it.
 - Volume slider in the menu.
 - Space plays and stops, and Command-Q quits.
 
+<img src="docs/inforadio-menu.png" alt="The Inforadio menu open under the menu bar, with inforadio-Berlin playing" width="420" />
+
+The menu, with inforadio-Berlin playing.
+
 It has no window, no account, no settings screen and no analytics. It only
 connects to the radio's stream servers.
 
