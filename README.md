@@ -6,8 +6,11 @@ news radio. One click starts it, one click stops it.
 ## What it does
 
 - Sits in the menu bar as a radio icon. The icon changes while it plays.
-- Plays the **inforadio-Berlin** live stream, or **inforadio-FR** (the French
-  feed from inforadio.fr). Pick one from the menu; it starts straight away.
+- Plays one of two live streams. Pick one from the menu; it starts straight away:
+  - **inforadio-Berlin**: the rbb Inforadio stream. Its address is set in `config.json`.
+  - **inforadio-FR**: the French-language feed from inforadio.fr, delivered as an
+    HLS stream (`.m3u8`) over Infomaniak's servers. Its address is fixed in the
+    code and is not in `config.json`.
 - Volume slider in the menu.
 - Space plays and stops, and Command-Q quits.
 
@@ -39,7 +42,8 @@ The Berlin stream address is in `config.json`:
 
 The app is sandboxed, so it reads this file from its own container's Documents
 folder. If the file is missing or unreadable, it uses the same address built
-in. The French station address is fixed in the code.
+in. The French station address is fixed in the code, so changing `config.json`
+does not change it.
 
 Only `https://` streams are played.
 
