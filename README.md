@@ -63,3 +63,12 @@ No licence file yet. Add one before sharing the code.
 ---
 
 Enjoy the news, and happy listening!
+
+```
+   _________________________
+  |  (o)       ~~~~~~~      |
+  |   ___________________   |
+  |  |  |  |  |  |  |  |  |  |
+  |__|__|__|__|__|__|__|__|__|
+                    Inforadio
+```
